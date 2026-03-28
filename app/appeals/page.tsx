@@ -1,0 +1,107 @@
+import type { Metadata } from 'next'
+import Link from 'next/link'
+import { siteConfig } from '@/lib/siteConfig'
+import ContactForm from '@/components/ContactForm'
+
+export const metadata: Metadata = {
+  title: 'Criminal Appeals & Post-Conviction | Kim-Reynolds Law Medina Ohio',
+  description:
+    'Convicted of a crime in Ohio and believe something went wrong? Learn about criminal appeals, post-conviction relief, and your options. Call Kim-Reynolds Law.',
+}
+
+export default function AppealsPage() {
+  return (
+    <>
+      <section className="bg-navy text-cream py-16 md:py-24">
+        <div className="max-w-6xl mx-auto px-4">
+          <p className="text-gold text-xs uppercase tracking-widest font-semibold mb-3">Practice Area</p>
+          <h1 className="text-4xl md:text-5xl font-serif text-cream leading-tight mb-5">
+            Appeals & Post-Conviction Representation
+          </h1>
+          <p className="text-cream/80 text-lg max-w-2xl leading-relaxed mb-8">
+            A conviction is not always the end. If something went wrong during your case —
+            a legal error at trial, ineffective assistance of counsel, newly discovered evidence,
+            or constitutional violations — post-conviction options may be available.
+            Deadlines are strict, and acting promptly matters.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4">
+            <a href={siteConfig.phoneHref} className="btn-call">Call {siteConfig.phone}</a>
+            <Link href="/contact" className="btn-secondary">Request Consultation</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white py-16">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="section-heading mb-2">Direct Appeals</h2>
+          <span className="divider-gold"></span>
+          <div className="prose-legal space-y-4">
+            <p>
+              A direct appeal is filed after a conviction, asking a higher court to review whether
+              legal errors occurred in the trial court. In Ohio, misdemeanor convictions from
+              municipal court are appealed to the county Court of Common Pleas. Felony convictions
+              from Common Pleas Court are appealed to the Ohio Court of Appeals.
+            </p>
+            <p>
+              An appeal is not a new trial. The appellate court reviews the record of the proceedings
+              below — transcripts, exhibits, motions, and rulings — and decides whether errors of law
+              occurred that affected the outcome. New evidence is generally not introduced on direct
+              appeal.
+            </p>
+            <p>
+              <strong>Notice of appeal deadlines in Ohio are strict.</strong> A notice of appeal
+              must typically be filed within 30 days of the judgment entry. Missing this deadline
+              can forfeit your right to a direct appeal. If you were recently convicted and believe
+              an error occurred, contact us immediately.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-cream py-16">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="section-heading mb-2">Post-Conviction Relief Options</h2>
+          <span className="divider-gold"></span>
+          <div className="space-y-5 mt-6">
+            {[
+              ['Post-Conviction Petition (R.C. 2953.21)', 'An Ohio post-conviction petition allows you to raise constitutional claims that were not properly raised on direct appeal — including claims of ineffective assistance of trial or appellate counsel, newly discovered evidence, or violations of constitutional rights. These petitions must typically be filed within 365 days of the filing of the trial transcripts.'],
+              ['Motion for New Trial', 'Ohio courts may grant a new trial when newly discovered evidence exists that the defendant could not have discovered with due diligence before trial, and that evidence would likely have changed the verdict. This is a high standard, but it applies in the right cases.'],
+              ['Habeas Corpus', 'Federal habeas corpus petitions under 28 U.S.C. § 2254 challenge state convictions on constitutional grounds in federal court. These are available after state remedies are exhausted and have strict filing deadlines (one year from the final state judgment in most cases).'],
+              ['Sealing and Expungement', 'Some Ohio criminal records may be eligible for sealing, which removes the conviction from public access. Eligibility depends on the charge type, the outcome, and the time elapsed. Not all convictions are eligible.'],
+              ['Sentence Modification', 'In some circumstances, courts retain jurisdiction to modify a sentence. This depends heavily on the specific case, the court, and when the sentence was imposed.'],
+            ].map(([title, desc]) => (
+              <div key={title} className="bg-white rounded-lg border border-gray-200 p-5">
+                <h4 className="font-semibold text-navy mb-2">{title}</h4>
+                <p className="text-sm text-slate leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-navy py-16 pb-24 md:pb-16">
+        <div className="max-w-4xl mx-auto px-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+            <div>
+              <h2 className="text-2xl md:text-3xl font-serif text-cream mb-4">
+                Believe Something Went Wrong in Your Case?
+              </h2>
+              <p className="text-cream/70 leading-relaxed mb-4">
+                Appeal deadlines are short. Post-conviction deadlines vary but also require
+                prompt action. Call or request a consultation to review your situation.
+              </p>
+              <p className="text-cream/50 text-xs mb-6">
+                A consultation does not commit you to proceeding. But it gives you the information
+                you need to make an informed decision.
+              </p>
+              <a href={siteConfig.phoneHref} className="btn-call">Call {siteConfig.phone}</a>
+            </div>
+            <div className="bg-white rounded-xl p-6">
+              <ContactForm compact />
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  )
+}
