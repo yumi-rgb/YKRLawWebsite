@@ -142,6 +142,7 @@ export default function Header() {
           <nav className="hidden lg:flex items-center gap-5 xl:gap-7">
             <Link href="/" className="text-sm font-medium text-[#222222] hover:text-[#C7A84F] transition-colors">Home</Link>
             <Link href="/about" className="text-sm font-medium text-[#222222] hover:text-[#C7A84F] transition-colors">About</Link>
+            <Link href="/team" className="text-sm font-medium text-[#222222] hover:text-[#C7A84F] transition-colors whitespace-nowrap">Our Team</Link>
             <Dropdown label="Criminal Defense" links={criminalLinks} />
             <Dropdown label="Child Support Defense" links={childSupportLinks} />
             <Link href="/limited-scope" className="text-sm font-medium text-[#222222] hover:text-[#C7A84F] transition-colors whitespace-nowrap">Limited-Scope</Link>
@@ -180,6 +181,8 @@ export default function Header() {
               className="block py-2.5 text-sm font-medium text-[#0F172A] border-b border-[#E5E7EB]">Home</Link>
             <Link href="/about" onClick={() => setMenuOpen(false)}
               className="block py-2.5 text-sm font-medium text-[#0F172A] border-b border-[#E5E7EB]">About</Link>
+            <Link href="/team" onClick={() => setMenuOpen(false)}
+              className="block py-2.5 text-sm font-medium text-[#0F172A] border-b border-[#E5E7EB]">Our Team</Link>
             <Dropdown label="Criminal Defense" links={criminalLinks} mobile onClose={() => setMenuOpen(false)} />
             <Dropdown label="Child Support Defense" links={childSupportLinks} mobile onClose={() => setMenuOpen(false)} />
             <Link href="/limited-scope" onClick={() => setMenuOpen(false)}

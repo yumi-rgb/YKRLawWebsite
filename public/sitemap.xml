@@ -1,6 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://medinacriminaldefense.com/</loc>
-  </url>
+
+  <!-- Core pages -->
+  <url><loc>https://medinacriminaldefense.com/</loc><priority>1.0</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/about/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/team/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/contact/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+
+  <!-- Local SEO pages -->
+  <url><loc>https://medinacriminaldefense.com/criminal-defense-medina-county/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/criminal-defense-wayne-county/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+
+  <!-- Criminal defense practice areas -->
+  <url><loc>https://medinacriminaldefense.com/criminal-defense/</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/ovi-dui/</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/domestic-violence/</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/drug-charges/</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/assault-violent-offenses/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/theft-property-crimes/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/probation-violations-warrants/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/bench-warrants/</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/appeals/</loc><priority>0.75</priority><changefreq>monthly</changefreq></url>
+
+  <!-- Child support / enforcement -->
+  <url><loc>https://medinacriminaldefense.com/felony-non-support/</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/child-support-contempt/</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
+
+  <!-- Other services -->
+  <url><loc>https://medinacriminaldefense.com/limited-scope/</loc><priority>0.75</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/courts-served/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+
+  <!-- Resource pages -->
+  <url><loc>https://medinacriminaldefense.com/what-to-do/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/arraignment-ohio/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/missed-court/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/talk-to-police/</loc><priority>0.75</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/faq/</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+
 </urlset>

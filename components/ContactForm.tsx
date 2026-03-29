@@ -11,15 +11,17 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
     e.preventDefault()
     setState('submitting')
     const data = new FormData(e.currentTarget)
+    data.append('access_key', '881777c7-a460-405f-8b40-afd308ff6971')
+    data.append('subject', 'New Consultation Request — medinacriminaldefense.com')
+    data.append('from_name', 'YKR Law Website')
     try {
-      // Replace with your Formspree endpoint or other handler
-      const res = await fetch('https://formspree.io/f/REPLACE_WITH_YOUR_ID', {
+      const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         body: data,
-        headers: { Accept: 'application/json' },
       })
-      setState(res.ok ? 'success' : 'error')
-      if (res.ok) (e.target as HTMLFormElement).reset()
+      const json = await res.json()
+      setState(json.success ? 'success' : 'error')
+      if (json.success) (e.target as HTMLFormElement).reset()
     } catch {
       setState('error')
     }

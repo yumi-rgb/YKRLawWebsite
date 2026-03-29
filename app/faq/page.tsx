@@ -100,9 +100,20 @@ const faqs = [
   },
 ]
 
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.flatMap(g => g.items.map(item => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  }))),
+}
+
 export default function FAQPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <section className="bg-navy text-cream py-16 md:py-24">
         <div className="max-w-6xl mx-auto px-4">
           <p className="text-gold text-xs uppercase tracking-widest font-semibold mb-3">Information</p>

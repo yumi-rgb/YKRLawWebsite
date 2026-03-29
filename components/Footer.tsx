@@ -56,6 +56,7 @@ export default function Footer() {
                 { l: 'Felony Non-Support', h: '/felony-non-support' },
                 { l: 'Child Support Contempt', h: '/child-support-contempt' },
                 { l: 'Limited-Scope Representation', h: '/limited-scope' },
+                { l: 'Our Team', h: '/team' },
               ].map(item => (
                 <li key={item.h}>
                   <Link href={item.h} className="hover:text-[#C7A84F] transition-colors">{item.l}</Link>
