@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/probation-violations-warrants/' },
   title: 'Probation Violations & Warrants Attorney Medina Ohio',
   description:
-    'Probation violation or active warrant in Medina or Wayne County Ohio? These require immediate action. Call Kim-Reynolds Law now before the situation gets worse.',
+    'Probation violation or active warrant in Medina or Wayne County Ohio? These require immediate action. Call the Law Office of Yu Mi Kim-Reynolds now before the situation gets worse.',
 }
 
 export default function ProbationWarrantsPage() {

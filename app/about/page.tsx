@@ -5,7 +5,7 @@ import { siteConfig } from '@/lib/siteConfig'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/about/' },
-  title: 'About Yu Mi Kim-Reynolds | Criminal Defense Attorney Medina Ohio',
+  title: 'About Yu Mi Kim-Reynolds | Medina Ohio Defense Attorney',
   description:
     'Yu Mi Kim-Reynolds is an Ohio criminal defense attorney serving Medina County, Wayne County, and Northeast Ohio. Background in engineering, business, and law. University of Akron School of Law.',
 }

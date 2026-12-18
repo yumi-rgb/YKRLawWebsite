@@ -5,7 +5,7 @@ import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/limited-scope/' },
-  title: 'Limited-Scope Criminal Defense Representation | Northeast Ohio',
+  title: 'Limited-Scope Criminal Defense | Northeast Ohio',
   description:
     'The Law Office of Yu Mi Kim-Reynolds offers limited-scope legal representation for defined parts of a criminal case when appropriate. Serving Medina County and Northeast Ohio.',
 }

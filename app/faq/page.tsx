@@ -4,7 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/faq/' },
-  title: 'Criminal Defense FAQ | Kim-Reynolds Law Medina Ohio',
+  title: 'Criminal Defense FAQ Medina Ohio',
   description:
     'Common questions about criminal charges in Ohio — should you talk to police, what happens at arraignment, do you need a lawyer for a misdemeanor, and more.',
 }

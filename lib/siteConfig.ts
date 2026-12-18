@@ -1,6 +1,6 @@
 export const siteConfig = {
   firmName: 'Law Office of Yu Mi Kim-Reynolds',
-  shortName: 'YKR Law',
+  shortName: 'Kim-Reynolds',
   attorney: 'Yu Mi Kim-Reynolds',
   domain: 'https://medinacriminaldefense.com',
 

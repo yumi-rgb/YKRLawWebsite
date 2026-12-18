@@ -5,9 +5,9 @@ import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/criminal-defense/' },
-  title: 'Criminal Defense Attorney Medina Ohio | Kim-Reynolds Law',
+  title: 'Criminal Defense Attorney Medina Ohio',
   description:
-    'Facing a criminal charge in Medina County or Wayne County Ohio? Understand the process, your rights, and your options. Kim-Reynolds Law handles criminal defense throughout Northeast Ohio.',
+    'Facing a criminal charge in Medina County or Wayne County Ohio? Understand the process, your rights, and your options. The Law Office of Yu Mi Kim-Reynolds handles criminal defense throughout Northeast Ohio.',
 }
 
 const practiceAreas = [

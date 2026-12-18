@@ -4,9 +4,9 @@ import { siteConfig } from '@/lib/siteConfig'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/courts-served/' },
-  title: 'Courts Served – Medina, Wayne & Summit County | Kim-Reynolds Law',
+  title: 'Courts Served – Medina, Wayne & Summit County',
   description:
-    'Kim-Reynolds Law handles criminal defense in Medina County, Wayne County, Summit County, and surrounding Northeast Ohio courts. See the full list of courts served.',
+    'The Law Office of Yu Mi Kim-Reynolds handles criminal defense in Medina County, Wayne County, Summit County, and surrounding Northeast Ohio courts. See the full list of courts served.',
 }
 
 const courts = [
@@ -103,7 +103,7 @@ export default function CourtsServedPage() {
             Courts We Serve in Northeast Ohio
           </h1>
           <p className="text-cream/80 text-lg max-w-2xl leading-relaxed mb-8">
-            Kim-Reynolds Law regularly handles cases in Medina County, Wayne County, Summit County,
+            The Law Office of Yu Mi Kim-Reynolds regularly handles cases in Medina County, Wayne County, Summit County,
             and surrounding Northeast Ohio courts. Local experience — knowing the courts, the judges,
             and the prosecutors — matters in practice, not just in theory.
           </p>

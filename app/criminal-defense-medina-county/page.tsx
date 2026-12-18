@@ -5,7 +5,7 @@ import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/criminal-defense-medina-county/' },
-  title: 'Criminal Defense Lawyer Medina County Ohio | YKR Law',
+  title: 'Criminal Defense Lawyer Medina County Ohio',
   description:
     'Facing criminal charges in Medina County Ohio? The Law Office of Yu Mi Kim-Reynolds provides experienced criminal defense in Medina, Wadsworth, Brunswick, and surrounding courts. Call (330) 331-9172.',
 }

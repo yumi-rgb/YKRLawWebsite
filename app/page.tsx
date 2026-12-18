@@ -7,7 +7,7 @@ import FaqAccordion from '@/components/FaqAccordion'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
-  title: 'Criminal Defense Attorney Medina Ohio | Law Office of Yu Mi Kim-Reynolds',
+  title: 'Yu Mi Kim-Reynolds | Criminal Defense Attorney, Medina OH',
   description:
     'Experienced criminal defense representation in Medina County, Wayne County, and Northeast Ohio. OVI/DUI, domestic violence, drug charges, warrants, and more. Call (330) 331-9172.',
 }

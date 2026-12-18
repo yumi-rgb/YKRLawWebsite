@@ -5,7 +5,7 @@ import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/felony-non-support/' },
-  title: 'Felony Non-Support of Dependents Defense | Medina & Wayne County Ohio',
+  title: 'Felony Non-Support Defense | Medina & Wayne County',
   description:
     'Charged with felony non-support of dependents in Ohio? Understand the charges, consequences, and your options. Serving Medina County, Wayne County, and Northeast Ohio.',
 }

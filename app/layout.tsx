@@ -12,7 +12,7 @@ const playfair = Playfair_Display({ subsets: ['latin'], variable: '--font-playfa
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.domain),
   title: {
-    default: 'Criminal Defense Attorney Medina Ohio | Law Office of Yu Mi Kim-Reynolds',
+    default: 'Yu Mi Kim-Reynolds | Criminal Defense Attorney, Medina OH',
     template: '%s',
   },
   description:

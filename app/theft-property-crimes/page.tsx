@@ -5,9 +5,9 @@ import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/theft-property-crimes/' },
-  title: 'Theft & Property Crime Defense Medina Ohio | Kim-Reynolds Law',
+  title: 'Theft & Property Crime Defense Medina Ohio',
   description:
-    'Charged with theft, shoplifting, burglary, or a property crime in Medina or Wayne County Ohio? Understand the charges and your options. Call Kim-Reynolds Law.',
+    'Charged with theft, shoplifting, burglary, or a property crime in Medina or Wayne County Ohio? Understand the charges and your options. Call the Law Office of Yu Mi Kim-Reynolds.',
 }
 
 export default function TheftPage() {

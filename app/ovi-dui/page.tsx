@@ -7,37 +7,37 @@ export const metadata: Metadata = {
   alternates: { canonical: '/ovi-dui/' },
   title: 'OVI / DUI Defense Attorney Medina Ohio',
   description:
-    'Charged with OVI or DUI in Medina County or Wayne County? Understand Ohio OVI penalties, license suspension, and your options. Call Kim-Reynolds Law.',
+    'Charged with OVI or DUI in Medina County or Wayne County? Understand Ohio OVI penalties, license suspension, and your options. Call the Law Office of Yu Mi Kim-Reynolds.',
 }
 
 const penalties = [
   {
     label: 'First OVI (Low Test)',
     jail: '3 days – 6 months',
-    fine: '$375 – $1,075',
-    license: '1 year suspension',
-    notes: 'Driver intervention program may substitute for jail days',
+    fine: '$565 – $1,075',
+    license: '1–3 year suspension',
+    notes: 'A 3-day driver intervention program may replace the 3 days in jail',
   },
   {
-    label: 'First OVI (High Test / Refusal)',
+    label: 'First OVI (High Test)',
     jail: '6 days – 6 months',
-    fine: '$375 – $1,075',
+    fine: '$565 – $1,075',
     license: '1–3 year suspension',
-    notes: 'High test = .17 BAC or higher',
+    notes: 'High test = .17 BAC or higher; 3 days jail + 3-day driver intervention program, or 6 days jail',
   },
   {
     label: 'Second OVI (within 10 years)',
-    jail: '10 days – 6 months',
-    fine: '$525 – $1,625',
+    jail: '10 days – 6 months (20 days if high test)',
+    fine: '$715 – $1,625',
     license: '1–7 year suspension',
-    notes: 'Minimum jail mandatory; ignition interlock required',
+    notes: '90-day vehicle immobilization and plate impoundment if the vehicle is registered to you',
   },
   {
     label: 'Third OVI (within 10 years)',
-    jail: '30 days – 1 year',
-    fine: '$850 – $2,750',
+    jail: '30 days – 1 year (60 days if high test)',
+    fine: '$1,040 – $2,750',
     license: '2–12 year suspension',
-    notes: 'May be charged as felony depending on prior history',
+    notes: 'Misdemeanor; vehicle forfeiture if registered to you',
   },
 ]
 
@@ -116,22 +116,22 @@ export default function OviPage() {
             <p>
               If you tested at or above the legal limit or refused a breath/blood test, Ohio law
               triggers an <strong>Administrative License Suspension</strong> — separate from any
-              criminal penalty. This suspension begins immediately at the time of arrest, not at
+              criminal penalty. This suspension takes effect immediately when the officer serves the notice, not at
               conviction.
             </p>
             <p>
-              You have a narrow window — typically 30 days from the arrest — to appeal the ALS to the
-              court. Missing that deadline generally waives your right to contest it. This is one reason
+              You can appeal the ALS at your initial appearance in court or within 30 days after it.
+              The initial appearance must be held within five days of the arrest. Missing that deadline generally waives your right to contest it. This is one reason
               it is important to contact an attorney quickly after an OVI arrest, not after your first
               court date.
             </p>
             <div className="bg-white rounded-lg border border-gray-200 p-5 mt-4">
               <h4 className="font-semibold text-navy mb-3">ALS Suspension Periods</h4>
               <ul className="text-sm text-slate space-y-2">
-                <li className="flex gap-3"><span className="text-gold">→</span> Failed test (first offense): <strong>90 days</strong></li>
-                <li className="flex gap-3"><span className="text-gold">→</span> Refusal (first offense): <strong>1 year</strong></li>
-                <li className="flex gap-3"><span className="text-gold">→</span> Failed test (prior OVI within 6 years): <strong>1 year</strong></li>
-                <li className="flex gap-3"><span className="text-gold">→</span> Refusal (prior OVI within 6 years): <strong>3 years</strong></li>
+                <li className="flex gap-3"><span className="text-gold">→</span> Failed test, no prior OVI in 10 years: <strong>90 days</strong></li>
+                <li className="flex gap-3"><span className="text-gold">→</span> Refusal, no prior in 10 years: <strong>1 year</strong></li>
+                <li className="flex gap-3"><span className="text-gold">→</span> Failed test, 1 prior in 10 years: <strong>1 year</strong> (2 priors: 2 years; 3 or more: 3 years)</li>
+                <li className="flex gap-3"><span className="text-gold">→</span> Refusal, 1 prior in 10 years: <strong>2 years</strong> (2 priors: 3 years; 3 or more: 5 years)</li>
               </ul>
               <p className="text-xs text-slate mt-3">
                 A limited driving privileges order may be available in some cases. This allows driving for
@@ -199,8 +199,9 @@ export default function OviPage() {
             </table>
           </div>
           <p className="text-xs text-slate mt-3">
-            Felony OVI (4th offense within 10 years or 6th in 20 years) carries significantly higher
-            penalties including potential state prison. Vehicle forfeiture may also apply.
+            Felony OVI (4th offense within 10 years, 6th within 20 years, or any OVI after a prior felony
+            OVI) carries a fine of $1,540 to $10,500, a 3-year-to-life license suspension, and possible
+            state prison. Vehicle forfeiture may also apply.
           </p>
         </div>
       </section>
@@ -212,8 +213,8 @@ export default function OviPage() {
           <span className="divider-gold"></span>
           <ol className="space-y-5 mt-6">
             {[
-              ['Arrest and booking', 'You are taken into custody, your driver\'s license is confiscated, and you receive a paper temporary license valid for 15 days.'],
-              ['ALS begins', 'The administrative license suspension begins immediately at arrest unless challenged within 30 days.'],
+              ['Arrest and booking', 'You are taken into custody, your driver\'s license is taken and the suspension notice is served if you failed or refused a test.'],
+              ['ALS begins', 'The administrative license suspension starts right away. You can appeal it at your initial appearance or within 30 days after.'],
               ['Arraignment', 'Your first court appearance, where charges are read and you enter an initial plea. Bond may be addressed.'],
               ['Pre-trial hearings', 'Defense and prosecution exchange evidence. Motions to suppress — challenging the stop, the test, or the procedure — are filed here if applicable.'],
               ['Negotiation or trial', 'Many OVI cases resolve through a plea agreement. Some cases go to trial. The path depends on the facts of the specific case.'],

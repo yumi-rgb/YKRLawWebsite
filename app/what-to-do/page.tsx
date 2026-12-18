@@ -5,7 +5,7 @@ import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/what-to-do/' },
-  title: 'Charged With a Crime in Ohio? What To Do | Kim-Reynolds Law',
+  title: 'Charged With a Crime in Ohio? What To Do',
   description:
     'Arrested or charged with a crime in Ohio? This guide explains what to do first, what arraignment means, and why getting a lawyer early matters. Serving Medina and Wayne County.',
 }

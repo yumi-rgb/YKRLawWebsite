@@ -5,9 +5,9 @@ import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/appeals/' },
-  title: 'Criminal Appeals & Post-Conviction | Kim-Reynolds Law Medina Ohio',
+  title: 'Criminal Appeals & Post-Conviction Medina Ohio',
   description:
-    'Convicted of a crime in Ohio and believe something went wrong? Learn about criminal appeals, post-conviction relief, and your options. Call Kim-Reynolds Law.',
+    'Convicted of a crime in Ohio and believe something went wrong? Learn about criminal appeals, post-conviction relief, and your options. Call the Law Office of Yu Mi Kim-Reynolds.',
 }
 
 export default function AppealsPage() {

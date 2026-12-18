@@ -13,7 +13,7 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
     const data = new FormData(e.currentTarget)
     data.append('access_key', '881777c7-a460-405f-8b40-afd308ff6971')
     data.append('subject', 'New Consultation Request — medinacriminaldefense.com')
-    data.append('from_name', 'YKR Law Website')
+    data.append('from_name', 'Law Office of Yu Mi Kim-Reynolds Website')
     try {
       const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/drug-charges/' },
   title: 'Drug Charges Defense Attorney Medina Ohio',
   description:
-    'Facing drug possession, trafficking, or distribution charges in Medina or Wayne County Ohio? Understand your options. Call Kim-Reynolds Law for a confidential consultation.',
+    'Facing drug possession, trafficking, or distribution charges in Medina or Wayne County Ohio? Understand your options. Call the Law Office of Yu Mi Kim-Reynolds for a confidential consultation.',
 }
 
 const drugCharges = [

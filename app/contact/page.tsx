@@ -4,7 +4,7 @@ import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/contact/' },
-  title: 'Contact | Kim-Reynolds Criminal Defense Medina Ohio',
+  title: 'Contact a Medina Ohio Criminal Defense Attorney',
   description:
     'Contact the Law Office of Yu Mi Kim-Reynolds for a confidential criminal defense consultation. Serving Medina County, Wayne County, and Northeast Ohio.',
 }
