@@ -37,4 +37,8 @@
   <url><loc>https://medinacriminaldefense.com/talk-to-police/</loc><priority>0.75</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://medinacriminaldefense.com/faq/</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
 
+  <!-- Policies -->
+  <url><loc>https://medinacriminaldefense.com/privacy-policy/</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://medinacriminaldefense.com/sms-terms/</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
+
 </urlset>

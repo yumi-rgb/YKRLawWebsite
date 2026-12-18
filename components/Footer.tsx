@@ -101,7 +101,13 @@ export default function Footer() {
         </div>
 
         <div className="pt-8 flex flex-col md:flex-row gap-4 justify-between items-start md:items-center text-xs text-white/30">
-          <p>© {year} {siteConfig.firmName}. All rights reserved.</p>
+          <div className="space-y-2">
+            <p>© {year} {siteConfig.firmName}. All rights reserved.</p>
+            <p className="flex gap-4">
+              <Link href="/privacy-policy" className="text-white/60 hover:text-[#C7A84F] transition-colors">Privacy Policy</Link>
+              <Link href="/sms-terms" className="text-white/60 hover:text-[#C7A84F] transition-colors">SMS Terms &amp; Conditions</Link>
+            </p>
+          </div>
           <p className="max-w-xl leading-relaxed">
             <strong className="text-white/50">Disclaimer:</strong> This website is for informational
             purposes only and does not constitute legal advice or create an attorney-client relationship.
