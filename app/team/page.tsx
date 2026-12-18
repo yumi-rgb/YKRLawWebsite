@@ -35,7 +35,13 @@ const team: { name: string; title: string; bio: string; photo?: string; initials
     name: 'Rory Hendrix',
     title: 'Client Services',
     initials: 'RH',
-    bio: 'Handles scheduling and is often the first person clients speak with when they call the office.',
+    bio: 'Handles scheduling and court filings, and keeps clients informed about upcoming dates.',
+  },
+  {
+    name: 'Judy Jones',
+    title: 'Legal Assistant',
+    initials: 'JJ',
+    bio: 'Takes new-client calls and handles intake, and is often the first person you speak with when you call the office.',
   },
 ]
 
@@ -54,7 +60,7 @@ export default function TeamPage() {
 
       <section className="bg-white py-16">
         <div className="max-w-[1200px] mx-auto px-4">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {team.map(person => (
               <div key={person.name}
                 className="flex sm:block bg-white border border-[#E5E7EB] rounded-[16px] overflow-hidden shadow-[0_2px_8px_rgba(15,23,42,0.06)]">
