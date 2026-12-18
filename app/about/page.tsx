@@ -76,9 +76,15 @@ export default function AboutPage() {
               </div>
 
               <p>
-                Yu Mi Kim-Reynolds is an Ohio attorney representing individuals facing criminal
-                charges and related legal matters in Medina County, Wayne County, and surrounding
-                Northeast Ohio courts.
+                Yu Mi Kim-Reynolds came to criminal defense as a chemical engineer with an MBA. Engineers
+                are trained to test the data before trusting the conclusion, and she reads a police report,
+                a breath-test result, or a lab report the same way: what was measured, how, and whether the
+                method holds up.
+              </p>
+
+              <p>
+                Today she represents people facing criminal charges and related matters in Medina County,
+                Wayne County, and surrounding Northeast Ohio courts.
               </p>
 
               <p>
