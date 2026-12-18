@@ -23,7 +23,7 @@ const team: { name: string; title: string; bio: string; photo?: string; initials
     name: 'George Bradley',
     title: 'Associate Attorney',
     initials: 'GB',
-    bio: "Admitted to practice in Ohio in May 2026. Handles the firm's municipal court cases, including OVI, traffic, and misdemeanor charges in Medina, Wadsworth, and Wayne County courts, working alongside Yu Mi Kim-Reynolds.",
+    bio: "Handles the firm's municipal court cases, including OVI, traffic, and misdemeanor charges in Medina, Wadsworth, and Wayne County courts, working alongside Yu Mi Kim-Reynolds.",
   },
   {
     name: 'Beth Ann Moser',
