@@ -4,6 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/appeals/' },
   title: 'Criminal Appeals & Post-Conviction | Kim-Reynolds Law Medina Ohio',
   description:
     'Convicted of a crime in Ohio and believe something went wrong? Learn about criminal appeals, post-conviction relief, and your options. Call Kim-Reynolds Law.',
@@ -38,9 +39,9 @@ export default function AppealsPage() {
           <div className="prose-legal space-y-4">
             <p>
               A direct appeal is filed after a conviction, asking a higher court to review whether
-              legal errors occurred in the trial court. In Ohio, misdemeanor convictions from
-              municipal court are appealed to the county Court of Common Pleas. Felony convictions
-              from Common Pleas Court are appealed to the Ohio Court of Appeals.
+              legal errors occurred in the trial court. In Ohio, both misdemeanor convictions from municipal court and felony convictions
+              from the Court of Common Pleas are appealed to the district Court of Appeals. For
+              Medina, Wayne, and Summit County cases, that is the Ninth District Court of Appeals.
             </p>
             <p>
               An appeal is not a new trial. The appellate court reviews the record of the proceedings

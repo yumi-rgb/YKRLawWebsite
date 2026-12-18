@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { siteConfig } from '@/lib/siteConfig'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/talk-to-police/' },
   title: 'Should You Talk to the Police? | Ohio Criminal Defense',
   description:
     'Should you talk to police after an arrest or investigation in Ohio? The honest answer — and what to say instead. From the Law Office of Yu Mi Kim-Reynolds.',

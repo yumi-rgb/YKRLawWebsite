@@ -3,6 +3,7 @@ import { siteConfig } from '@/lib/siteConfig'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/contact/' },
   title: 'Contact | Kim-Reynolds Criminal Defense Medina Ohio',
   description:
     'Contact the Law Office of Yu Mi Kim-Reynolds for a confidential criminal defense consultation. Serving Medina County, Wayne County, and Northeast Ohio.',
@@ -93,9 +94,10 @@ export default function ContactPage() {
               <div className="bg-cream border border-gray-200 rounded-lg p-5">
                 <h4 className="font-semibold text-navy mb-2">Confidentiality</h4>
                 <p className="text-sm text-slate leading-relaxed">
-                  Attorney-client privilege applies to our consultations. What you share with
-                  this office is protected. Submitting the form does not by itself create an
-                  attorney-client relationship, but the content of your consultation is confidential.
+                  What you tell us in a consultation is kept confidential. Submitting the form does not
+                  create an attorney-client relationship, so please do not include details about
+                  what happened. Just give us your name, phone number, the court, and your next
+                  court date, and we will call you.
                 </p>
               </div>
             </div>

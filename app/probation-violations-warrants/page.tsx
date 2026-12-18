@@ -4,6 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/probation-violations-warrants/' },
   title: 'Probation Violations & Warrants Attorney Medina Ohio',
   description:
     'Probation violation or active warrant in Medina or Wayne County Ohio? These require immediate action. Call Kim-Reynolds Law now before the situation gets worse.',

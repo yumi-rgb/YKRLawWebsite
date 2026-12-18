@@ -105,7 +105,8 @@ export default function Footer() {
           <p className="max-w-xl leading-relaxed">
             <strong className="text-white/50">Disclaimer:</strong> This website is for informational
             purposes only and does not constitute legal advice or create an attorney-client relationship.
-            Prior results do not guarantee similar outcomes. Ohio Supreme Court Rule 7.2 compliance.
+            Prior results do not guarantee a similar outcome. Attorney advertising. Responsible attorney:
+            Yu Mi Kim-Reynolds, 209 N. Broadway Street, Medina, Ohio 44256.
           </p>
         </div>
       </div>

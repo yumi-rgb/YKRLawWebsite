@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { siteConfig } from '@/lib/siteConfig'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/missed-court/' },
   title: 'What To Do If You Missed Court in Ohio',
   description:
     'Missed a court date in Ohio? A bench warrant has likely been issued. Here is what happens next and what you should do immediately. Medina County criminal defense.',

@@ -4,6 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/ovi-dui/' },
   title: 'OVI / DUI Defense Attorney Medina Ohio',
   description:
     'Charged with OVI or DUI in Medina County or Wayne County? Understand Ohio OVI penalties, license suspension, and your options. Call Kim-Reynolds Law.',

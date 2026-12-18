@@ -4,6 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/domestic-violence/' },
   title: 'Domestic Violence Defense Attorney Medina Ohio',
   description:
     'Charged with domestic violence in Medina or Wayne County? Understand protection orders, the court process, and your rights. Call Kim-Reynolds Law for a confidential consultation.',

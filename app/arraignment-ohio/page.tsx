@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { siteConfig } from '@/lib/siteConfig'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/arraignment-ohio/' },
   title: 'What Happens at an Arraignment in Ohio?',
   description:
     'Arraignment in Ohio explained plainly. What it is, what happens, what plea to enter, and why having an attorney matters. Medina County and Northeast Ohio criminal defense.',

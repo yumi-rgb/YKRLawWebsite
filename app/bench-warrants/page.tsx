@@ -4,6 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/bench-warrants/' },
   title: 'Bench Warrants & Missed Court Dates | Medina Ohio Criminal Defense',
   description:
     'Active bench warrant or missed court date in Medina or Wayne County Ohio? Act now — warrants mean you can be arrested at any time. Call the Law Office of Yu Mi Kim-Reynolds.',

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.domain),
   title: {
     default: 'Criminal Defense Attorney Medina Ohio | Law Office of Yu Mi Kim-Reynolds',
-    template: '%s | Kim-Reynolds Criminal Defense',
+    template: '%s',
   },
   description:
     'Criminal defense attorney serving Medina County, Wayne County, and Northeast Ohio. OVI/DUI, domestic violence, drug charges, warrants, and more. Call (330) 331-9172.',

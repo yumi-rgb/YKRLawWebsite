@@ -4,6 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/assault-violent-offenses/' },
   title: 'Assault & Violent Offense Defense Medina Ohio | Kim-Reynolds Law',
   description:
     'Charged with assault or a violent offense in Medina or Wayne County Ohio? Understand the charges, the process, and your options. Call Kim-Reynolds Law.',

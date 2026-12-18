@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { siteConfig } from '@/lib/siteConfig'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/courts-served/' },
   title: 'Courts Served – Medina, Wayne & Summit County | Kim-Reynolds Law',
   description:
     'Kim-Reynolds Law handles criminal defense in Medina County, Wayne County, Summit County, and surrounding Northeast Ohio courts. See the full list of courts served.',

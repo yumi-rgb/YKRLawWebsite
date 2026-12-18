@@ -4,6 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/drug-charges/' },
   title: 'Drug Charges Defense Attorney Medina Ohio',
   description:
     'Facing drug possession, trafficking, or distribution charges in Medina or Wayne County Ohio? Understand your options. Call Kim-Reynolds Law for a confidential consultation.',
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
 
 const drugCharges = [
   {
-    charge: 'Drug Possession (1st or 5th degree felony)',
+    charge: 'Drug Possession (felony of the 1st through 5th degree)',
     examples: 'Fentanyl, heroin, cocaine, methamphetamine',
     potential: 'Up to 11 years prison, substantial fines, license suspension',
     notes: 'Amount and schedule of drug determines felony degree',

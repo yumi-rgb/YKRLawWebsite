@@ -4,6 +4,7 @@ import Image from 'next/image'
 import { siteConfig } from '@/lib/siteConfig'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/team/' },
   title: 'Our Team | Law Office of Yu Mi Kim-Reynolds | Medina, Ohio',
   description:
     'Meet the attorneys and staff at the Law Office of Yu Mi Kim-Reynolds, a criminal defense firm in Medina, Ohio serving Medina County, Wayne County, and Northeast Ohio.',

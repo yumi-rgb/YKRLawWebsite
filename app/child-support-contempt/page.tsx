@@ -4,6 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/child-support-contempt/' },
   title: 'Child Support Contempt Defense | Medina & Wayne County Ohio',
   description:
     'Facing child support contempt proceedings in Medina County or Wayne County Ohio? Understand the process and your options. Call the Law Office of Yu Mi Kim-Reynolds.',

@@ -4,6 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/criminal-defense-wayne-county/' },
   title: 'Criminal Defense Lawyer Wayne County Ohio | YKR Law',
   description:
     'Facing criminal charges in Wayne County Ohio? The Law Office of Yu Mi Kim-Reynolds provides experienced criminal defense in Wooster, Orrville, and Wayne County courts. Call (330) 331-9172.',
