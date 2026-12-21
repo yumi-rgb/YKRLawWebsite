@@ -41,6 +41,7 @@ const team: { name: string; title: string; bio: string; photo?: string; initials
     name: 'Judy Jones',
     title: 'Legal Assistant',
     initials: 'JJ',
+    photo: '/judy-jones.jpg',
     bio: 'Takes new-client calls and handles intake, and is often the first person you speak with when you call the office.',
   },
 ]
