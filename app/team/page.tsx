@@ -32,9 +32,10 @@ const team: { name: string; title: string; bio: string; photo?: string; initials
     bio: 'Supports case preparation, discovery review, and court filings.',
   },
   {
-    name: 'Rory Hendrix',
+    name: 'Rory Hendricks',
     title: 'Client Services',
     initials: 'RH',
+    photo: '/rory-hendricks.jpg',
     bio: 'Handles scheduling and court filings, and keeps clients informed about upcoming dates.',
   },
   {
