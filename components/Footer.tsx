@@ -97,6 +97,16 @@ export default function Footer() {
                 </a>
               </p>
             </address>
+            <div className="flex flex-wrap gap-3 mt-5">
+              <a href={siteConfig.payInvoiceUrl} target="_blank" rel="noopener noreferrer"
+                className="inline-flex px-4 py-2 border border-[#C7A84F] text-[#C7A84F] text-sm font-semibold rounded-[6px] hover:bg-[#C7A84F] hover:text-[#0F172A] transition-all">
+                Pay an Invoice
+              </a>
+              <a href={siteConfig.payRetainerUrl} target="_blank" rel="noopener noreferrer"
+                className="inline-flex px-4 py-2 border border-[#C7A84F] text-[#C7A84F] text-sm font-semibold rounded-[6px] hover:bg-[#C7A84F] hover:text-[#0F172A] transition-all">
+                Pay a Retainer
+              </a>
+            </div>
           </div>
         </div>
 

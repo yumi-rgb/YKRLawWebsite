@@ -112,8 +112,18 @@ export default function Header() {
           <p className="text-white/60 text-xs hidden sm:block">
             Serving Medina County · Wayne County · Summit County · Northeast Ohio
           </p>
+          <div className="flex items-center gap-3 sm:gap-4 sm:ml-auto whitespace-nowrap text-white font-semibold text-xs sm:text-sm">
+            <a href={siteConfig.payInvoiceUrl} target="_blank" rel="noopener noreferrer"
+              className="hover:text-[#C7A84F] transition-colors">
+              Pay an Invoice
+            </a>
+            <a href={siteConfig.payRetainerUrl} target="_blank" rel="noopener noreferrer"
+              className="hover:text-[#C7A84F] transition-colors">
+              Pay a Retainer
+            </a>
+          </div>
           <a href={siteConfig.phoneHref}
-            className="flex items-center gap-1.5 text-[#C7A84F] font-semibold text-sm hover:text-white transition-colors ml-auto">
+            className="flex items-center gap-1.5 text-[#C7A84F] font-semibold text-xs sm:text-sm whitespace-nowrap hover:text-white transition-colors ml-auto sm:ml-0">
             <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
               <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
             </svg>

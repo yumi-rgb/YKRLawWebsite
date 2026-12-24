@@ -5,6 +5,9 @@ export const siteConfig = {
   domain: 'https://medinacriminaldefense.com',
 
   phone: '(330) 331-9172',
+  // LawPay payment pages. Invoices (earned fees) go to operating; retainers go to trust. Do not swap.
+  payInvoiceUrl: 'https://secure.lawpay.com/pages/lawofficeofyumikimreynols/operating',
+  payRetainerUrl: 'https://secure.lawpay.com/pages/lawofficeofyumikimreynols/trust',
   phoneHref: 'tel:+13303319172',
   textHref: 'sms:+13303319172',
   email: 'frontdesk@ykrlaw.com',
