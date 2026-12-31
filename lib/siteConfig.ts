@@ -11,6 +11,7 @@ export const siteConfig = {
   phoneHref: 'tel:+13303319172',
   textHref: 'sms:+13303319172',
   email: 'frontdesk@ykrlaw.com',
+  facebookUrl: 'https://www.facebook.com/people/Attorney-Yu-Mi-Kim-Reynolds/100054639301741/',
 
   address: {
     street: '209 N. Broadway Street',

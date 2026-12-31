@@ -71,6 +71,7 @@ const schema = {
       ],
       serviceType: 'Criminal Defense',
       priceRange: '$$',
+      sameAs: [siteConfig.facebookUrl],
     },
     {
       '@type': 'Attorney',
