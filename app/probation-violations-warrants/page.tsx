@@ -154,6 +154,7 @@ export default function ProbationWarrantsPage() {
               ["Ask before you travel, move, or change jobs.", "Your conditions may require permission or notice first. Get the answer in writing if you can."],
               ["Do not ignore money you owe.", "If you cannot pay, keep going to your appointments and gather proof of your income and bills. Talk to your lawyer early about asking the court for more time."],
               ["Legal does not always mean allowed.", "Alcohol, marijuana, and some hemp or CBD products may break your conditions or cause a failed test, even when they are legal for other adults. Tell the person testing you about your prescriptions, and bring proof."],
+              ["Report all contact with law enforcement.", "If your conditions say to report any contact with law enforcement, that means all contact, not just an arrest or a ticket. It counts even if you were only a witness or the victim. Check your conditions for how soon you must report it, and keep proof that you did."],
               ["Call a lawyer before you explain a possible violation.", "Be polite and truthful, and never lie to your probation officer. But what you say can be used against you at a violation hearing. If you missed something, failed a test, or were arrested or charged, call a lawyer right away. Do not wait: your conditions may give you a short deadline to report it."],
               ["Never skip court.", "Missing a hearing can lead to a warrant, even if the original problem was small."],
             ].map(([title, desc], i) => (
