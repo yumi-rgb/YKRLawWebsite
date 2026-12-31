@@ -27,7 +27,7 @@ const favorable = [
   },
 ]
 
-// Briefs written for Attorney Wesley A. Johnston, who was the attorney of record.
+// Briefs written for another attorney, who was the attorney of record.
 const briefsForOthers = [
   {
     title: 'OVI conviction reversed',
@@ -175,12 +175,12 @@ export default function AppealsPage() {
             </details>
           </div>
 
-          <h3 className="font-serif text-2xl text-navy mt-10 mb-4">Briefs written for another attorney</h3>
+          <h3 className="font-serif text-2xl text-navy mt-10 mb-4">Briefs written for other attorneys</h3>
           <p className="text-slate leading-relaxed mb-4">
-            Attorney Kim-Reynolds also wrote appeal briefs for Attorney Wesley A. Johnston, who was the
-            attorney of record. She was not counsel of record in these cases. Of 36 such appeals, 31 were
-            affirmed, meaning the lower court&rsquo;s decision stood. Four with a favorable result, in full
-            or in part, are described here.
+            Because of her appeals experience, Attorney Kim-Reynolds also writes briefs for other
+            attorneys. She was not counsel of record in these cases. Of 36 appeals she briefed for one
+            attorney, 31 were affirmed, meaning the lower court&rsquo;s decision stood. Four with a
+            favorable result, in full or in part, are described here.
           </p>
           <div className="grid sm:grid-cols-2 gap-4">
             {briefsForOthers.map((b) => (
