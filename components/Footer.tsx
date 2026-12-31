@@ -13,7 +13,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <Image src="/full_logo_dark.png" alt={siteConfig.firmName}
-              width={200} height={56} className="h-11 w-auto mb-5 opacity-90" />
+              width={364} height={193} className="h-20 w-auto mb-5 opacity-90" />
             <p className="text-sm leading-relaxed mb-4">
               Criminal defense representation for people facing charges in Medina County,
               Wayne County, Summit County, and surrounding Northeast Ohio courts.

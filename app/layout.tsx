@@ -36,7 +36,9 @@ export const metadata: Metadata = {
     siteName: siteConfig.firmName,
     title: 'Criminal Defense Attorney – Medina & Wayne County Ohio',
     description: 'Experienced criminal defense representation for people facing real charges in Northeast Ohio.',
+    images: [{ url: '/link-preview.jpg', width: 1200, height: 630, alt: 'Law Office of Yu Mi Kim-Reynolds — Criminal Defense Attorney' }],
   },
+  twitter: { card: 'summary_large_image' },
   robots: { index: true, follow: true },
   icons: {
     icon: [{ url: '/favicon_dark.png', type: 'image/png' }],

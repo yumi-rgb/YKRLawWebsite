@@ -177,10 +177,10 @@ export default function OviPage() {
             other factors. This is not legal advice — it is a general reference.
           </p>
           <div className="overflow-x-auto">
-            <table className="w-full text-sm border-collapse">
+            <table className="w-full min-w-[580px] text-sm border-collapse [&_td]:align-top">
               <thead>
                 <tr className="bg-navy text-cream">
-                  <th className="text-left px-4 py-3 font-semibold">Charge</th>
+                  <th className="text-left px-4 py-3 font-semibold w-[34%] md:w-[42%]">Charge</th>
                   <th className="text-left px-4 py-3 font-semibold">Jail</th>
                   <th className="text-left px-4 py-3 font-semibold">Fine</th>
                   <th className="text-left px-4 py-3 font-semibold">License</th>
@@ -189,7 +189,10 @@ export default function OviPage() {
               <tbody>
                 {penalties.map((row, i) => (
                   <tr key={row.label} className={i % 2 === 0 ? 'bg-white' : 'bg-cream/50'}>
-                    <td className="px-4 py-3 font-medium text-navy">{row.label}</td>
+                    <td className="px-4 py-3 font-medium text-navy">
+                      {row.label}
+                      <span className="block mt-1 text-xs font-normal text-slate">{row.notes}</span>
+                    </td>
                     <td className="px-4 py-3 text-slate">{row.jail}</td>
                     <td className="px-4 py-3 text-slate">{row.fine}</td>
                     <td className="px-4 py-3 text-slate">{row.license}</td>

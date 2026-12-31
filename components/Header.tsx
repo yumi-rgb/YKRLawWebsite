@@ -134,22 +134,22 @@ export default function Header() {
 
       {/* Main nav */}
       <div className="max-w-[1200px] mx-auto px-4">
-        <div className="flex items-center justify-between h-16 gap-6">
+        <div className="flex items-center justify-between h-20 gap-4 xl:gap-6">
 
           {/* Logo */}
           <Link href="/" className="shrink-0">
             <Image
               src="/full_logo_light.png"
               alt="Law Office of Yu Mi Kim-Reynolds — Criminal Defense Attorney"
-              width={220}
-              height={62}
+              width={364}
+              height={193}
               priority
-              className="h-10 w-auto"
+              className="h-16 w-auto"
             />
           </Link>
 
           {/* Desktop nav */}
-          <nav className="hidden lg:flex items-center gap-5 xl:gap-7">
+          <nav className="hidden lg:flex items-center gap-3 xl:gap-7">
             <Link href="/" className="text-sm font-medium text-[#222222] hover:text-[#C7A84F] transition-colors">Home</Link>
             <Link href="/about" className="text-sm font-medium text-[#222222] hover:text-[#C7A84F] transition-colors">About</Link>
             <Link href="/team" className="text-sm font-medium text-[#222222] hover:text-[#C7A84F] transition-colors whitespace-nowrap">Our Team</Link>
