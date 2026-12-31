@@ -23,6 +23,7 @@ const team: { name: string; title: string; bio: string; photo?: string; initials
     name: 'George Bradley',
     title: 'Associate Attorney',
     initials: 'GB',
+    photo: '/george-bradley.jpg',
     bio: "Handles the firm's municipal court cases, including OVI, traffic, and misdemeanor charges in Medina, Wadsworth, and Wayne County courts, working alongside Yu Mi Kim-Reynolds.",
   },
   {
