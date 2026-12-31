@@ -27,6 +27,38 @@ const favorable = [
   },
 ]
 
+// Briefs written for Attorney Wesley A. Johnston, who was the attorney of record.
+const briefsForOthers = [
+  {
+    title: 'OVI conviction reversed',
+    text: 'The court found too little evidence that the client had driven the vehicle.',
+    cite: '2021-Ohio-4598',
+    county: 'Medina',
+    url: 'https://www.supremecourt.ohio.gov/rod/docs/pdf/9/2021/2021-Ohio-4598.pdf',
+  },
+  {
+    title: 'Drug convictions and guilty plea set aside',
+    text: 'The trial court had not told the client that pleading guilty gives up the right to a jury trial.',
+    cite: '2022-Ohio-2024',
+    county: 'Belmont',
+    url: 'https://www.supremecourt.ohio.gov/rod/docs/pdf/7/2022/2022-Ohio-2024.pdf',
+  },
+  {
+    title: 'Criminal mischief conviction reversed',
+    text: 'The trial lawyer did not ask for an acquittal when the State failed to prove who committed the offense.',
+    cite: '2023-Ohio-1076',
+    county: 'Wayne',
+    url: 'https://www.supremecourt.ohio.gov/rod/docs/pdf/9/2023/2023-Ohio-1076.pdf',
+  },
+  {
+    title: 'OVI case reversed in part',
+    text: 'The State did not properly prove a prior OVI conviction, and it agreed on appeal that this was an error. The rest of the decision was affirmed.',
+    cite: '2023-Ohio-4467',
+    county: 'Wayne',
+    url: 'https://www.supremecourt.ohio.gov/rod/docs/pdf/9/2023/2023-Ohio-4467.pdf',
+  },
+]
+
 const affirmedCount = counselOfRecord.filter((a) => a.result.startsWith('Affirmed')).length
 const urlFor = (cite: string) => counselOfRecord.find((a) => a.cite === cite)?.url
 
@@ -141,6 +173,30 @@ export default function AppealsPage() {
                 <AppealTable rows={counselOfRecord} />
               </div>
             </details>
+          </div>
+
+          <h3 className="font-serif text-2xl text-navy mt-10 mb-4">Briefs written for another attorney</h3>
+          <p className="text-slate leading-relaxed mb-4">
+            Attorney Kim-Reynolds also wrote appeal briefs for Attorney Wesley A. Johnston, who was the
+            attorney of record. She was not counsel of record in these cases. Of 36 such appeals, 31 were
+            affirmed, meaning the lower court&rsquo;s decision stood. Four with a favorable result, in full
+            or in part, are described here.
+          </p>
+          <div className="grid sm:grid-cols-2 gap-4">
+            {briefsForOthers.map((b) => (
+              <div key={b.cite} className="bg-white rounded-lg border border-gray-200 p-5">
+                <h4 className="font-semibold text-navy mb-2">{b.title}</h4>
+                <p className="text-sm text-slate leading-relaxed mb-3">{b.text}</p>
+                <a
+                  href={b.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-navy underline"
+                >
+                  Read the decision, {b.cite} ({b.county} County)
+                </a>
+              </div>
+            ))}
           </div>
 
           <p className="mt-6 text-sm text-slate leading-relaxed">
