@@ -20,6 +20,9 @@ export default function AboutPage() {
             Yu Mi Kim-Reynolds
           </h1>
           <p className="text-white/60 text-lg mt-3">Criminal Defense Attorney · Northeast Ohio</p>
+          <p className="text-[#C7A84F] text-base mt-2">
+            Chair, Criminal Law Section, Medina County Bar Association
+          </p>
         </div>
       </section>
 
@@ -137,6 +140,22 @@ export default function AboutPage() {
                     'Admitted to the United States District Court for the Northern District of Ohio',
                     'Medina County Bar Association',
                     'Wayne County Bar Association',
+                  ].map(item => (
+                    <li key={item} className="flex gap-3">
+                      <span className="text-[#C7A84F] mt-1 shrink-0">·</span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div>
+                <h3 className="font-serif text-xl text-[#0F172A] mb-3 mt-6">Boards &amp; Leadership</h3>
+                <ul className="space-y-2 text-sm">
+                  {[
+                    'Chair, Criminal Law Section, Medina County Bar Association',
+                    'Member, Medina County Law Library Resources Board',
+                    'Member, Medina County Recovery Court (drug court) Program Advisory Board',
                   ].map(item => (
                     <li key={item} className="flex gap-3">
                       <span className="text-[#C7A84F] mt-1 shrink-0">·</span>

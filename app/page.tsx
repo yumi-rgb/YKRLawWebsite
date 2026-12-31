@@ -62,21 +62,40 @@ export default function HomePage() {
   return (
     <>
       {/* ── HERO ─────────────────────────────────────────────────────────── */}
-      <section className="bg-[#0F172A] py-20 md:py-28">
-        <div className="max-w-[1200px] mx-auto px-4">
+      <section className="bg-[#0F172A] py-8 lg:py-20">
+        <div className="max-w-[1200px] mx-auto px-4 lg:grid lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-14 lg:items-center">
           <div className="max-w-2xl">
-            <p className="text-[#C7A84F] text-xs font-semibold uppercase tracking-[0.15em] mb-5">
+            {/* Photo and name, phone and tablet */}
+            <div className="flex items-center gap-4 mb-6 lg:hidden">
+              <Image
+                src="/attorney-photo.jpg"
+                alt="Yu Mi Kim-Reynolds — Criminal Defense Attorney, Medina Ohio"
+                width={480}
+                height={600}
+                priority
+                className="w-28 h-36 shrink-0 rounded-[10px] object-cover object-top border border-white/15"
+              />
+              <div>
+                <p className="font-serif text-xl text-white leading-snug">Yu Mi Kim-Reynolds</p>
+                <p className="text-white/70 text-sm leading-snug mt-1.5">
+                  Chair, Criminal Law Section, Medina County Bar Association
+                </p>
+              </div>
+            </div>
+            <p className="hidden sm:block text-[#C7A84F] text-xs font-semibold uppercase tracking-[0.15em] mb-5">
               Criminal Defense · Medina County · Northeast Ohio
             </p>
-            <h1 className="font-serif text-4xl md:text-5xl lg:text-[3.25rem] text-white leading-[1.2] mb-6">
+            <h1 className="font-serif text-3xl md:text-5xl lg:text-[3.25rem] text-white leading-[1.2] mb-6">
               Charged with a crime in Medina County or Northeast Ohio?
             </h1>
-            <p className="text-white/70 text-lg md:text-xl leading-relaxed mb-8 max-w-xl">
-              The Law Office of Yu Mi Kim-Reynolds represents individuals facing criminal charges,
-              warrants, and enforcement proceedings in courts throughout Northeast Ohio.
+            <p className="text-white/80 text-base md:text-lg leading-relaxed mb-8 max-w-xl">
+              Yu Mi Kim-Reynolds came to criminal defense as a chemical engineer with an MBA. Engineers
+              are trained to test the data before trusting the conclusion, and she reads a police report,
+              a breath-test result, or a lab report the same way: what was measured, how, and whether the
+              method holds up.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-3 mb-10">
+            <div className="flex flex-col sm:flex-row gap-3 mb-8">
               <a href={siteConfig.phoneHref}
                 className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-[#C7A84F] text-[#0F172A] font-bold rounded-[6px] hover:brightness-110 transition-all shadow-[0_8px_24px_rgba(15,23,42,0.10)]">
                 <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
@@ -90,8 +109,28 @@ export default function HomePage() {
               </Link>
             </div>
 
+            <p className="text-white/60 text-sm leading-relaxed mb-4 max-w-xl">
+              The Law Office of Yu Mi Kim-Reynolds represents individuals facing criminal charges,
+              warrants, and enforcement proceedings in courts throughout Northeast Ohio.
+            </p>
             <p className="text-white/40 text-sm">
               Confidential consultations.&ensp;·&ensp;Clear guidance.&ensp;·&ensp;Local court experience.
+            </p>
+          </div>
+
+          {/* Photo and name, desktop */}
+          <div className="hidden lg:block">
+            <Image
+              src="/attorney-photo.jpg"
+              alt="Yu Mi Kim-Reynolds — Criminal Defense Attorney, Medina Ohio"
+              width={480}
+              height={600}
+              priority
+              className="w-full aspect-[4/5] rounded-[16px] object-cover object-top border border-white/15"
+            />
+            <p className="font-serif text-2xl text-white mt-5">Yu Mi Kim-Reynolds</p>
+            <p className="text-white/70 text-sm leading-relaxed mt-1">
+              Chair, Criminal Law Section, Medina County Bar Association
             </p>
           </div>
         </div>
@@ -157,6 +196,45 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ── PAYMENT OPTIONS ──────────────────────────────────────────────── */}
+      <section id="payment-options" className="bg-white py-16 border-t border-[#E5E7EB]">
+        <div className="max-w-[1200px] mx-auto px-4">
+          <div className="max-w-2xl">
+            <p className="text-[#C7A84F] text-xs font-semibold uppercase tracking-[0.15em] mb-3">
+              Payment Options
+            </p>
+            <h2 className="font-serif text-2xl md:text-3xl text-[#0F172A] mb-3">
+              Pay over time with Affirm
+            </h2>
+            <div className="w-10 h-0.5 bg-[#C7A84F] mb-5"></div>
+            <p className="text-[#222222] leading-relaxed mb-4">
+              Clients can pay retainers and invoices online through LawPay by credit or debit card,
+              eCheck, or Pay Later, which is financing through Affirm.
+            </p>
+            <ol className="list-decimal pl-5 space-y-2 text-[#222222] leading-relaxed mb-4">
+              <li>Agree on the fee with our office first.</li>
+              <li>Open the payment page on your own phone or computer and choose Pay Later.</li>
+              <li>Apply with Affirm. If you are approved, review the terms before you accept.</li>
+              <li>You make your payments to Affirm, not to our office.</li>
+            </ol>
+            <p className="text-[#6B7280] text-sm mb-6">
+              Affirm is a separate company. It decides who is approved and sets the terms, and
+              interest may apply. If you are not approved, you can pay another way.
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <a href={siteConfig.payRetainerUrl} target="_blank" rel="noopener noreferrer"
+                className="inline-flex items-center px-5 py-2.5 border border-[#0F172A] text-[#0F172A] text-sm font-semibold rounded-[6px] hover:bg-[#0F172A] hover:text-white transition-all">
+                Pay a Retainer
+              </a>
+              <a href={siteConfig.payInvoiceUrl} target="_blank" rel="noopener noreferrer"
+                className="inline-flex items-center px-5 py-2.5 border border-[#0F172A] text-[#0F172A] text-sm font-semibold rounded-[6px] hover:bg-[#0F172A] hover:text-white transition-all">
+                Pay an Invoice
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── WHY THIS FIRM ────────────────────────────────────────────────── */}
       <section className="bg-[#FAFAFA] py-20 border-t border-[#E5E7EB]">
         <div className="max-w-[1200px] mx-auto px-4">
@@ -190,8 +268,7 @@ export default function HomePage() {
       {/* ── ATTORNEY ─────────────────────────────────────────────────────── */}
       <section className="bg-white py-20 border-t border-[#E5E7EB]">
         <div className="max-w-[1200px] mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
+            <div className="max-w-2xl">
               <p className="text-[#C7A84F] text-xs font-semibold uppercase tracking-[0.15em] mb-3">The Attorney</p>
               <h2 className="font-serif text-3xl md:text-4xl text-[#0F172A] mb-4">Yu Mi Kim-Reynolds</h2>
               <div className="w-10 h-0.5 bg-[#C7A84F] mb-6"></div>
@@ -213,17 +290,6 @@ export default function HomePage() {
                 </svg>
               </Link>
             </div>
-            {/* Attorney photo */}
-            <div className="rounded-[16px] overflow-hidden border border-[#E5E7EB] shadow-[0_8px_24px_rgba(15,23,42,0.10)] aspect-[4/5]">
-              <Image
-                src="/attorney-photo.jpg"
-                alt="Yu Mi Kim-Reynolds — Criminal Defense Attorney, Medina Ohio"
-                width={480}
-                height={600}
-                className="w-full h-full object-cover object-top"
-              />
-            </div>
-          </div>
         </div>
       </section>
 

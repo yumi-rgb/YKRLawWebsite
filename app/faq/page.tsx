@@ -86,6 +86,10 @@ const faqs = [
     category: 'Working With This Firm',
     items: [
       {
+        q: 'Can I pay over time?',
+        a: 'You may be able to. Our LawPay payment page includes a Pay Later option through Affirm for retainers and invoices. You apply with Affirm, which decides who is approved and sets the terms, and interest may apply. If you are approved, you make your payments to Affirm. Please agree on the fee with our office before you apply.',
+      },
+      {
         q: 'How quickly will you respond if I call?',
         a: `We aim to respond to all calls and consultation requests as quickly as possible. If you call during business hours at ${siteConfig.phone}, you should be able to reach someone. For after-hours matters, leave a message and we will return the call as soon as possible. If you have a warrant or an imminent court date, say so — urgent situations are prioritized.`,
       },
