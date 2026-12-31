@@ -39,7 +39,6 @@ export const counselOfRecord: Appeal[] = [
   {"county": "Wayne", "number": "23AP0016, 23AP0017", "cite": "2024-Ohio-1723", "type": "Criminal", "result": "Affirmed", "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/9/2024/2024-Ohio-1723.pdf"},
   {"county": "Medina", "number": "2023CA0016-M", "cite": "2024-Ohio-116", "type": "Criminal", "result": "Affirmed", "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/9/2024/2024-Ohio-116.pdf"},
   {"county": "Medina", "number": "23CA0007-M", "cite": "2023-Ohio-4463", "type": "Criminal", "result": "Affirmed", "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/9/2023/2023-Ohio-4463.pdf"},
-  {"county": "Medina", "number": "23CA0025-M", "cite": "2023-Ohio-4301", "type": "Juvenile", "result": "Affirmed", "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/9/2023/2023-Ohio-4301.pdf"},
   {"county": "Medina", "number": "21CA0048-M", "cite": "2023-Ohio-3743", "type": "Criminal", "result": "Sentence reversed", "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/9/2023/2023-Ohio-3743.pdf"},
   {"county": "Medina", "number": "22CA0039-M", "cite": "2023-Ohio-2636", "type": "Criminal", "result": "Affirmed", "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/9/2023/2023-Ohio-2636.pdf"},
   {"county": "Medina", "number": "22CA0068-M", "cite": "2023-Ohio-2340", "type": "Family", "result": "Affirmed", "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/9/2023/2023-Ohio-2340.pdf"},
