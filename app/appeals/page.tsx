@@ -47,9 +47,13 @@ function AppealTable({ rows }: { rows: Appeal[] }) {
           {rows.map((a) => (
             <tr key={a.cite} className="border-b border-gray-200 align-top">
               <td className="py-2 pr-4 whitespace-nowrap">
-                <a href={a.url} target="_blank" rel="noopener noreferrer" className="text-navy underline">
-                  {a.cite}
-                </a>
+                {a.url ? (
+                  <a href={a.url} target="_blank" rel="noopener noreferrer" className="text-navy underline">
+                    {a.cite}
+                  </a>
+                ) : (
+                  a.cite
+                )}
               </td>
               <td className="py-2 pr-4">{a.county}</td>
               <td className="hidden sm:table-cell py-2 pr-4">{a.number}</td>
@@ -105,8 +109,8 @@ export default function AppealsPage() {
             </p>
             <p>
               Appeals are hard to win. In {affirmedCount} of these cases the appeals court left the
-              ruling against the client in place. The decisions are listed below so you can read them for
-              yourself.
+              ruling against the client in place. The decisions are listed below, with links so you can
+              read them for yourself. Cases about children are listed without links.
             </p>
           </div>
 
