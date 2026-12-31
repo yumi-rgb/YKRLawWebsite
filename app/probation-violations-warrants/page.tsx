@@ -137,6 +137,46 @@ export default function ProbationWarrantsPage() {
         </div>
       </section>
 
+      {/* Probation tips */}
+      <section id="probation-tips" className="bg-white py-16">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="section-heading mb-2">How to Stay on Track on Probation</h2>
+          <span className="divider-gold"></span>
+          <p className="text-slate leading-relaxed mb-8">
+            Most probation problems start small: a missed appointment, a lost form, a payment that
+            slipped. These habits help you avoid them.
+          </p>
+          <ol className="space-y-5">
+            {[
+              ["Know your conditions.", "Read every page before you sign, and ask about anything you do not understand. Keep a copy where you can find it."],
+              ["Show up, and be early.", "Put every appointment, test, class, and court date on your phone. If an emergency comes up, call before the appointment, not after."],
+              ["Keep proof of everything.", "Save receipts, class certificates, community service hours, pay stubs, and test results. Write down the date and time of each call to your probation officer."],
+              ["Ask before you travel, move, or change jobs.", "Your conditions may require permission or notice first. Get the answer in writing if you can."],
+              ["Do not ignore money you owe.", "If you cannot pay, keep going to your appointments and gather proof of your income and bills. Talk to your lawyer early about asking the court for more time."],
+              ["Legal does not always mean allowed.", "Alcohol, marijuana, and some hemp or CBD products may break your conditions or cause a failed test, even when they are legal for other adults. Tell the person testing you about your prescriptions, and bring proof."],
+              ["Call a lawyer before you explain a possible violation.", "Be polite and truthful, and never lie to your probation officer. But what you say can be used against you at a violation hearing. If you missed something, failed a test, or were arrested or charged, call a lawyer right away. Do not wait: your conditions may give you a short deadline to report it."],
+              ["Never skip court.", "Missing a hearing can lead to a warrant, even if the original problem was small."],
+            ].map(([title, desc], i) => (
+              <li key={title} className="flex gap-4">
+                <span className="shrink-0 w-7 h-7 rounded-full bg-gold text-navy font-bold text-sm flex items-center justify-center mt-0.5">{i + 1}</span>
+                <div>
+                  <h3 className="font-semibold text-navy mb-1">{title}</h3>
+                  <p className="text-slate text-sm leading-relaxed">{desc}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <p className="text-slate text-sm leading-relaxed mt-8">
+            Every case is different. This is general information, not legal advice. Follow your own
+            court order and conditions, and ask a lawyer about your situation.
+          </p>
+          <p className="font-semibold text-navy mt-4">
+            Worried about a possible violation? Call{' '}
+            <a href={siteConfig.phoneHref} className="underline">{siteConfig.phone}</a> before your next appointment.
+          </p>
+        </div>
+      </section>
+
       {/* What to do */}
       <section className="bg-navy text-cream py-16">
         <div className="max-w-4xl mx-auto px-4">
