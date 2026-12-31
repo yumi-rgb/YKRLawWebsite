@@ -2,6 +2,68 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { siteConfig } from '@/lib/siteConfig'
 import ContactForm from '@/components/ContactForm'
+import { counselOfRecord, type Appeal } from '@/lib/appeals'
+
+const favorable = [
+  {
+    title: 'Conviction thrown out',
+    text: 'The appeals court found the evidence was not enough to convict. The conviction was vacated and the State could not try the case again. Attorney Kim-Reynolds was co-counsel.',
+    cite: '2020-Ohio-6989',
+  },
+  {
+    title: 'Dismissal upheld against the State',
+    text: 'The trial court dismissed one felony child support charge and most of two others. The State appealed. The appeals court ruled for the defense. Small parts of the two other charges remained.',
+    cite: '2024-Ohio-6065',
+  },
+  {
+    title: 'Conviction vacated in part',
+    text: 'A driving under suspension conviction was vacated because the driver was never told about the right to a jury trial. A second traffic conviction was affirmed.',
+    cite: '2023-Ohio-1073',
+  },
+  {
+    title: 'Prison sentence reversed',
+    text: 'The sentence used a law that did not apply to the older offense. The State agreed, and the case went back for a new sentence. The convictions stayed in place.',
+    cite: '2023-Ohio-3743',
+  },
+]
+
+const affirmedCount = counselOfRecord.filter((a) => a.result.startsWith('Affirmed')).length
+const urlFor = (cite: string) => counselOfRecord.find((a) => a.cite === cite)?.url
+
+function AppealTable({ rows }: { rows: Appeal[] }) {
+  return (
+    <div className="overflow-x-auto">
+      <table className="w-full text-left text-sm text-slate">
+        <thead>
+          <tr className="border-b border-gray-300 text-navy">
+            <th scope="col" className="py-2 pr-4 font-semibold">Decision</th>
+            <th scope="col" className="py-2 pr-4 font-semibold">County</th>
+            <th scope="col" className="hidden sm:table-cell py-2 pr-4 font-semibold">Case number</th>
+            <th scope="col" className="hidden sm:table-cell py-2 pr-4 font-semibold">Type</th>
+            <th scope="col" className="py-2 font-semibold">Result</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((a) => (
+            <tr key={a.cite} className="border-b border-gray-200 align-top">
+              <td className="py-2 pr-4 whitespace-nowrap">
+                <a href={a.url} target="_blank" rel="noopener noreferrer" className="text-navy underline">
+                  {a.cite}
+                </a>
+              </td>
+              <td className="py-2 pr-4">{a.county}</td>
+              <td className="hidden sm:table-cell py-2 pr-4">{a.number}</td>
+              <td className="hidden sm:table-cell py-2 pr-4">{a.type}</td>
+              <td className={a.result.startsWith('Affirmed') ? 'py-2' : 'py-2 font-semibold text-navy'}>
+                {a.result}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}
 
 export const metadata: Metadata = {
   alternates: { canonical: '/appeals/' },
@@ -29,6 +91,59 @@ export default function AppealsPage() {
             <a href={siteConfig.phoneHref} className="btn-call">Call {siteConfig.phone}</a>
             <Link href="/contact" className="btn-secondary">Request Consultation</Link>
           </div>
+        </div>
+      </section>
+
+      <section className="bg-cream py-16">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="section-heading mb-2">Appeals Experience</h2>
+          <span className="divider-gold"></span>
+          <div className="prose-legal space-y-4">
+            <p>
+              <strong>{counselOfRecord.length} decided appeals in Ohio courts since 2020.</strong> Attorney
+              Kim-Reynolds was counsel in each one. Other appeals are still pending.
+            </p>
+            <p>
+              Appeals are hard to win. In {affirmedCount} of these cases the appeals court left the
+              ruling against the client in place. The decisions are listed below so you can read them for
+              yourself.
+            </p>
+          </div>
+
+          <h3 className="font-serif text-2xl text-navy mt-10 mb-4">Favorable results</h3>
+          <div className="grid sm:grid-cols-2 gap-4">
+            {favorable.map((f) => (
+              <div key={f.cite} className="bg-white rounded-lg border border-gray-200 p-5">
+                <h4 className="font-semibold text-navy mb-2">{f.title}</h4>
+                <p className="text-sm text-slate leading-relaxed mb-3">{f.text}</p>
+                <a
+                  href={urlFor(f.cite)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-navy underline"
+                >
+                  Read the decision, {f.cite}
+                </a>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-8 space-y-4">
+            <details className="bg-white rounded-lg border border-gray-200 p-5">
+              <summary className="cursor-pointer font-semibold text-navy">
+                See all {counselOfRecord.length} decisions
+              </summary>
+              <div className="mt-4">
+                <AppealTable rows={counselOfRecord} />
+              </div>
+            </details>
+          </div>
+
+          <p className="mt-6 text-sm text-slate leading-relaxed">
+            Every case is different. Past results do not guarantee or predict the outcome of any future
+            case. &ldquo;Affirmed&rdquo; means the appeals court left the lower court&rsquo;s decision in
+            place.
+          </p>
         </div>
       </section>
 
